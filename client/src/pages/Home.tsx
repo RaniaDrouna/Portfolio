@@ -331,7 +331,7 @@ export default function Home() {
           <div className="hero-body">
             <div className="hero-copy">
               <p className="hero-kicker mono">SOFTWARE ENGINEERING / ARTIFICIAL INTELLIGENCE</p>
-              <h1>My work in software & AI<br /><span>A selection of projects & explorations</span></h1>
+              <h1>My work in software & AI<br /><span>Projects & explorations</span></h1>
               <p className="hero-lede">I build software for exploring, automating, and making sense of data. Still a student, developing my skills through projects and experimentation</p>
               <div className="hero-tags mono">
                 <span>PYTHON</span>
